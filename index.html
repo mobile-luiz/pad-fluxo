@@ -628,8 +628,18 @@
 </div>
 
 <script>
-    const firebaseConfig = { apiKey: "AIzaSyCyxo7Yr5e49ghtJtcFdC0hUneabN55AdI", authDomain: "pad-saude.firebaseapp.com", projectId: "pad-saude", storageBucket: "pad-saude.firebasestorage.app", messagingSenderId: "319207934229", appId: "1:319207934229:web:816b708430b29fd90c811c" };
+    const firebaseConfig = { 
+        apiKey: "AIzaSyCyxo7Yr5e49ghtJtcFdC0hUneabN55AdI", 
+    authDomain: "pad-saude.firebaseapp.com", 
+    projectId: "pad-saude", 
+    storageBucket: "pad-saude.firebasestorage.app",
+     messagingSenderId: "319207934229", 
+     appId: "1:319207934229:web:816b708430b29fd90c811c" };
     firebase.initializeApp(firebaseConfig);
+
+
+
+
     const dbRef = firebase.database().ref('simulacoes');
     let registrosMensais = [];
     let filtroAtivo = null;
